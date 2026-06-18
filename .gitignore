@@ -1,0 +1,31 @@
+# Dependencies
+/vendor/
+/node_modules/
+
+# Environment files
+.env
+.env.*
+
+# User uploads
+/uploads/
+
+# Logs and cache
+/logs/
+/cache/
+/tmp/
+*.log
+
+# Database backups
+*.sql
+
+# IDE settings
+.vscode/
+.idea/
+*.iml
+
+# Workspace files
+*.code-workspace
+
+# OS files
+.DS_Store
+Thumbs.db
